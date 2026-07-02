@@ -1,3 +1,3 @@
-# openai-developers-plugin-openai-developers-openai
+# Hu-repository
 
 Initial repository.
